@@ -1,0 +1,11 @@
+### 1. Exact Behavior of the Bug (What Happens)
+All immediate-shift R-type instructions (`sll`, `srl`, `sra`) ignore their 5-bit `shamt` field (`instr[10:6]`) and execute a **0-bit shift**, passing the source operand `rt` unmodified into the destination register regardless of operand sign or shift amount (`1`, `3`, `5`, `7`):
+* **On Positive Inputs (`$8 = 0x00000080`):** `sll $14, $8, 1`, `srl $15, $8, 3`, and `sra $16, $8, 5` all output **`0x00000080`** instead of `0x00000100`, `0x00000010`, and `0x00000004`.
+* **On Negative Inputs (`$9 = 0xFFFFFF80`):** `sll $17, $9, 3`, `srl $18, $9, 5`, and `sra $19, $9, 7` all output **`0xFFFFFF80`** instead of `0xFFFFFC00`, `0x07FFFFFC`, and `0xFFFFFFFF`.
+* **Register-Controlled Shifts Unaffected:** Every variable-shift instruction (`sllv`, `srlv`, `srav`) using the exact same operands and shift counts (`1`, `3`, `5`, `7`) from `rs` produces the exact expected output (`$20 = 0x00000100`, `$21 = 0x00000010`, `$22 = 0x00000004`, `$23 = 0xFFFFFC00`, `$24 = 0x07FFFFFC`, `$25 = 0xFFFFFFFF`), confirming that the barrel shifter's left, logical-right, and arithmetic-right hardware works properly when driven by `rs[4:0]`.
+
+---
+
+### 2. Probable Hardware Root Cause (Where It Arises From)
+1. **Missing `shamt` Multiplexer in the EX Stage (Hardwired to `rs[4:0]`):** In standard MIPS R-type encoding, `sll`, `srl`, and `sra` set `rs` (`instr[25:21]`) to `5'b00000` (`$0`) and place the shift count in `shamt` (`instr[10:6]`), whereas `sllv`, `srlv`, and `srav` place the shift count in `rs` (`instr[25:21]`) and set `shamt = 5'b00000`. If the EX-stage barrel shifter takes its 5-bit shift amount directly from `ReadData1[4:0]` (`rs`) without a multiplexer selecting `ID/EX.shamt` for immediate shifts, `sll`/`srl`/`sra` always shift by `rs = $0 = 0` while `sllv`/`srlv`/`srav` shift properly by `rs`.
+2. **Unpropagated `shamt` Field in the `ID/EX` Pipeline Register:** Alternatively, `instr[10:6]` is omitted or tied to `5'b00000` across the `ID/EX` pipeline boundary, feeding `0` into the EX-stage shift-amount multiplexer.

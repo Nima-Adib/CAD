@@ -1,0 +1,32 @@
+`pragma protect begin_protected
+`pragma protect version = 1
+`pragma protect encrypt_agent = "ModelSim" , encrypt_agent_info = "2020.1"
+`pragma protect key_keyowner = "Mentor Graphics Corporation" , key_keyname = "MGC-VERIF-SIM-RSA-2"
+`pragma protect key_method = "rsa"
+`pragma protect encoding = ( enctype = "base64" , line_length = 64 , bytes = 256 )
+`pragma protect key_block
+VxIaifY7KRVFiIUYyjLp39gaXiZ6Vyv4OTdqaW+xiQde7HmzZJI/U3RQQ/JBHICW
+ETgQVNsG6WmAS8AJ9RE+5WgI2Q6ZPm/CI1W3xotOKUdszqtx0fBp4K5/rsoaMlMH
+cer32NLt7fxGtw9qr79LfSIEp2lPynf82X8mcZBmHMSiUt2afsbM1EkFAgK++rLo
+BjziajrQdL3sfJ+8/2PKrzsbie7JlIRQWOf5UBY5AocdKG8AxrleK01dvvFLt6UP
+J0LrNPsbgyp0lV1GEFYntJUAGF+qedaUFw7FU7wEcQ3jxqOodCA/tQ2XB5B3oja4
+NUNiiJoh/f5Zl0kB4aGlUA==
+`pragma protect data_method = "aes128-cbc"
+`pragma protect encoding = ( enctype = "base64" , line_length = 64 , bytes = 688 )
+`pragma protect data_block
+9osExw/KkrbxCk6JzMmlgDoyXcb83ERMdOE9kfY1BWc30fFKAfJhZCCJpK+gvUaf
+UA7tOQlkmeZ9yD2QfyIXWqz4mb6PBjciOpptLFuVNEeuWmJLXbso1dfbT4ZaWIA7
+VYfJSIWN7UPYuLspuyYT+8lR8DhlOjQuWGVc8ZX1PAXr4lxS7ciHLYp8vx51pyIc
+eFakRcePDaLCG51I2wy2tAhu/GLSOjkcgb2JYZRPlrbHFt7r7g5CXwXPN23jkqtM
+HZTtBzqzR7KR1wnd1cgv1jZhqK/5EagWb8H31CAl3oU9QBdIpjN8R78UrOhCxGlo
+6sq0ZFMbh16monRLkLc1DB/9tJ57W4YOoSSNL2/jncXUgLrxXslSkBAMaQ+jytax
+qDC4D0CEIdUUgobSFZ49/le7B+q21SEtQZqhoQxNuHUoY2tCUR2s5MYrEyVvSo85
+5o0ehy+fSnhCfPXFicYy/jH5UXKzmYg44mIvPyPIL8APfZjR60IY8jDu4YFSLIv8
+BZOxwyffO47BVTWZXVhBYCW4mpvZJCDy1143oXMPgoU9Co3g0SV6bZvjie1bZk17
+eeK/75GD67vfJiXTAtauy4A6Y8WHbUkcKpki5CPIWiXmXno5pMBo7xNeeF+mTQJP
+1FU3y/uhjF0uZXsdnhhGqbiSpaQD9wlSgw2NrFvKei9LmZye6sogKywG7gJnV998
+PBozWV/2RpCWogAHHmq8MzxIu0MJXm7ydJLhaUJc0WAV9jqhBmyTRAlCe22u6SwU
+t5oG78ZnZFn9jDH3c4ZF0975YNwPzsD9jTlZo80x+fmezlr85TI8i7wmXlIqIcMm
+LGitDkNj4wyao8yMbcLfbhpmITTrTuCLHiwze/erk1Qek7fQqTd6MwETDWg9YJ0X
+bkEd8sLsOzxW8tr4jZRvlQ==
+`pragma protect end_protected

@@ -1,0 +1,477 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dZ:/run/media/mahyar/F092EC8892EC551E/intelFPGA/20.1/modelsim_ase/win32aloem
+v6zvkh2mSehC/AYo+KWb+qA==
+!s110 1795617344
+!i10b 0
+!s100 MMgURCO@Y7IS145^bAX?L3
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I`>lXgd;>^KmZ>eQ7==[6;1
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+!i119 1
+!i8a 1305645920
+Z2 dZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code
+w1795617344
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ALU.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ALU.vp
+!i122 17
+Z3 L0 17 1
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1795617344.000000
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ALU.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ALU.vp|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+n4615
+vx4iKtkgCGnJeb37k1Bge/A==
+!s110 1795617345
+!i10b 0
+!s100 ae7WG[I=T7J1IA1@OMgW40
+R0
+I:7R:nk1iSJF>kHgbHNAVT0
+R1
+!i119 1
+!i8a 563961664
+R2
+w1795617345
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/Controller.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/Controller.vp
+!i122 18
+R3
+R4
+r1
+!s85 0
+31
+Z7 !s108 1795617345.000000
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/Controller.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/Controller.vp|
+!i113 1
+R5
+R6
+nb929492
+vKT4s1XbshVX8fb2rRx5xSA==
+Z8 !s110 1795617346
+!i10b 0
+!s100 383F=^YYohG@I<fBe`F7I3
+R0
+IP:cVz<ld_8S3A?Id[n;Ql1
+R1
+!i119 1
+!i8a 219881456
+R2
+Z9 w1795617346
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/DataMemory.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/DataMemory.vp
+!i122 19
+R3
+R4
+r1
+!s85 0
+31
+R7
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/DataMemory.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/DataMemory.vp|
+!i113 1
+R5
+R6
+n640ae39
+vga4AUenWaJHwEwe7zQciTg==
+R8
+!i10b 0
+!s100 ?_d:=Y_OL2TBbcoZ=8FLz2
+R0
+I;_`>UUi8m^N2oVfE8:V?d1
+R1
+!i119 1
+!i8a 536634368
+R2
+R9
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/EXE.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/EXE.vp
+!i122 20
+R3
+R4
+r1
+!s85 0
+31
+!s108 1795617346.000000
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/EXE.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/EXE.vp|
+!i113 1
+R5
+R6
+n4ac5
+v0+7E0mFnh4eMIvzZtOwY0g==
+!s110 1795617347
+!i10b 0
+!s100 Q4jCR:MDS>haE=OD_8=aL3
+R0
+Ib]1^C2QEzW9mJM<95]XkQ3
+R1
+!i119 1
+!i8a 361817136
+R2
+w1795617347
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ForwardUnit.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ForwardUnit.vp
+!i122 21
+R3
+R4
+r1
+!s85 0
+31
+Z10 !s108 1795617347.000000
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ForwardUnit.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ForwardUnit.vp|
+!i113 1
+R5
+R6
+n8c4eed4
+vQo42RwMAXfdW64YW3GW4Hw==
+!s110 1795617348
+!i10b 0
+!s100 <hUS8jKb9Q62W`WkG5FA52
+R0
+I;La8@k[3Q<Hz@c;3EbHK50
+R1
+!i119 1
+!i8a 1184467792
+R2
+w1795617348
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/HazardUnit.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/HazardUnit.vp
+!i122 22
+R3
+R4
+r1
+!s85 0
+31
+R10
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/HazardUnit.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/HazardUnit.vp|
+!i113 1
+R5
+R6
+n88d6e04
+vh8j8Q5tQ0UQvoRd/eRlANA==
+Z11 !s110 1795617349
+!i10b 0
+!s100 :8@m1>LTJPEjUJ7PSL=LP3
+R0
+I5bl:=hEA[KFHO`M:N7Qdg3
+R1
+!i119 1
+!i8a 1526818496
+R2
+Z12 w1795617349
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ID.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ID.vp
+!i122 23
+R3
+R4
+r1
+!s85 0
+31
+!s108 1795617348.000000
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ID.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ID.vp|
+!i113 1
+R5
+R6
+n4d4
+vTIkDjBPRNqugAOzCjV1Aqw==
+R11
+!i10b 0
+!s100 `2J[4`VDGjf:`>8HHL8=j1
+R0
+I6NM[`fPSN42D5UkadU7`i0
+R1
+!i119 1
+!i8a 48547200
+R2
+R12
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/IDForwardUnit.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/IDForwardUnit.vp
+!i122 24
+R3
+R4
+r1
+!s85 0
+31
+!s108 1795617349.000000
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/IDForwardUnit.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/IDForwardUnit.vp|
+!i113 1
+R5
+R6
+n504ee94
+vEmj4mDZXAhzpqMvDUSjrvw==
+!s110 1795617350
+!i10b 0
+!s100 QDKfMJJSVYm]?YOkd6lAR1
+R0
+I]YKAHW]7EP^llU1ZC4lYC0
+R1
+!i119 1
+!i8a 1633761712
+R2
+w1795617350
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/IF.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/IF.vp
+!i122 25
+R3
+R4
+r1
+!s85 0
+31
+Z13 !s108 1795617350.000000
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/IF.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/IF.vp|
+!i113 1
+R5
+R6
+n4d6
+v82Ue40W4nWLEUTeK77GYFg==
+Z14 !s110 1795617351
+!i10b 0
+!s100 T=hzzJ=O`;VJ=VLYFbi_b2
+R0
+IXz;3c9c>1DJEZ@S?U>gBi2
+R1
+!i119 1
+!i8a 763730048
+R2
+Z15 w1795617351
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ImmExtend.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ImmExtend.vp
+!i122 26
+R3
+R4
+r1
+!s85 0
+31
+R13
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ImmExtend.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ImmExtend.vp|
+!i113 1
+R5
+R6
+n1cffc04
+v6+xi92Y1wpAI8uLFWU23tBR1tqv9Wy+Iei3beoz2qn8=
+R14
+!i10b 0
+!s100 e9ULIzjQf_o4]OdeTMG<c0
+R0
+I;2iPY2n6CBD?6affcFP8O3
+R1
+!i119 1
+!i8a 612235952
+R2
+R15
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/InstructionMemory.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/InstructionMemory.vp
+!i122 27
+R3
+R4
+r1
+!s85 0
+31
+!s108 1795617351.000000
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/InstructionMemory.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/InstructionMemory.vp|
+!i113 1
+R5
+R6
+ncd2d069
+vheWE5NgIi3V1ljgpfdDvyA==
+!s110 1795617352
+!i10b 0
+!s100 DhIdOHCGVFR]hW6I:@alc3
+R0
+Ie]:6nM39J>EH=O[5ghOf=3
+R1
+!i119 1
+!i8a 357489248
+R2
+w1795617352
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/MEM.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/MEM.vp
+!i122 28
+R3
+R4
+r1
+!s85 0
+31
+Z16 !s108 1795617352.000000
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/MEM.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/MEM.vp|
+!i113 1
+R5
+R6
+n519d
+vHsiu/Ti9cyDxJManJbyQag==
+Z17 !s110 1795617353
+!i10b 0
+!s100 a@E2Yij=KA1_8SR1j<Fae2
+R0
+I1<1ni:kMcQQMcMjoC?L>N2
+R1
+!i119 1
+!i8a 136197264
+R2
+Z18 w1795617353
+Z19 8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/Register.vp
+Z20 FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/Register.vp
+!i122 29
+R3
+R4
+r1
+!s85 0
+31
+R16
+Z21 !s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/Register.vp|
+Z22 !s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/Register.vp|
+!i113 1
+R5
+R6
+nbe0af42
+v1sIP0G75/xhieWEBPxPrjA==
+R17
+!i10b 0
+!s100 J^fkeIEcM:HmS`KiKZi?S3
+R0
+IAbnFAFCGV?SKWdzd1d9WN0
+R1
+!i119 1
+!i8a 1181466464
+R2
+R18
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/RegisterFile.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/RegisterFile.vp
+!i122 30
+R3
+R4
+r1
+!s85 0
+31
+!s108 1795617353.000000
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/RegisterFile.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/RegisterFile.vp|
+!i113 1
+R5
+R6
+nf4d3085
+vcMWKwEDJP2E1m/J3VLiGYJbAfJAKUsnkFPQf68DAI/w=
+R17
+!i10b 0
+!s100 <l5gQTD:9L>T_zGj]hD870
+R0
+I;]2=F7BV2zVGhH7VzRKhd0
+R1
+!i119 1
+!i8a 2066042688
+R2
+R18
+R19
+R20
+!i122 29
+R3
+R4
+r1
+!s85 0
+31
+R16
+R21
+R22
+!i113 1
+R5
+R6
+n39f898
+vKiPHVIaHFWYut3fl+NjTVw==
+!s110 1795617354
+!i10b 0
+!s100 cTI3ml[^G?FVP@IHF<T?32
+R0
+IjaYcWJX[]k=elnh_jni1<2
+R1
+!i119 1
+!i8a 1509411056
+R2
+w1795617354
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/TopPipeline.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/TopPipeline.vp
+!i122 31
+R3
+R4
+r1
+!s85 0
+31
+Z23 !s108 1795617354.000000
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/TopPipeline.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/TopPipeline.vp|
+!i113 1
+R5
+R6
+n314b35
+vTopPipeline_tb
+Z24 !s110 1795617355
+!i10b 1
+!s100 =o>X_n@HdmPQzKIWTSmL[2
+R0
+IO`26Mm62W;cBYEHNNHETb2
+R1
+R2
+w1795531551
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/TopPipeline_tb.v
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/TopPipeline_tb.v
+!i122 32
+L0 2 19
+R4
+r1
+!s85 0
+31
+R23
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/TopPipeline_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/TopPipeline_tb.v|
+!i113 1
+R5
+R6
+n@top@pipeline_tb
+vOKGUyWNxwI8zKH8Pt3vpZg==
+R24
+!i10b 0
+!s100 J<Qz4j3[lHX`@FMK7BiBM0
+R0
+IR243S4]z2^NE7hUPXFR^=1
+R1
+!i119 1
+!i8a 1701710272
+R2
+w1795617355
+8Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/WB.vp
+FZ:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/WB.vp
+!i122 33
+R3
+R4
+r1
+!s85 0
+31
+!s108 1795617355.000000
+!s107 Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/WB.vp|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/WB.vp|
+!i113 1
+R5
+R6
+n5b2

@@ -1,0 +1,88 @@
+Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/DataMemory.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/DataMemory.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ImmExtend.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ImmExtend.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/InstructionMemory.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/InstructionMemory.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ID.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ID.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/IF.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/IF.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/TopPipeline.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/TopPipeline.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/Controller.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/Controller.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/RegisterFile.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/RegisterFile.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/Register.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/Register.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ForwardUnit.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ForwardUnit.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/TopPipeline_tb.v {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/TopPipeline_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module TopPipeline_tb
+
+Top level modules:
+	TopPipeline_tb
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/MEM.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/MEM.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/WB.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/WB.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/IDForwardUnit.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/IDForwardUnit.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/HazardUnit.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/HazardUnit.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/EXE.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/EXE.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}} Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ALU.vp {1 {vlog -work work -stats=none Z:/home/mahyar/_/01_uni/03_cad/HW/HW3/CA3-Phase1/Assembler/code/ALU.vp
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+Top level modules:
+
+} {} {}}
